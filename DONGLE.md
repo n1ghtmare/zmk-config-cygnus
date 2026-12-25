@@ -58,6 +58,10 @@ Order matters, because all three devices hold stale bonding information.
 
 Pair the left half first, then the right one. The dongle assigns peripheral
 slots in the order they connect, and the display shows them in that order.
+The slots are saved on the dongle, so they keep that order. If the halves show
+on the wrong sides, set `CONFIG_PROSPECTOR_SWAP_PERIPHERAL_ORDER=y` in
+`config/cygnus_dongle.conf` instead of pairing again (pairing again needs a
+`settings_reset`, which also erases the ZMK Studio keymap).
 
 To go back to non-dongle mode, run a `settings_reset` on both halves again and
 flash the plain `cygnus_left` / `cygnus_right` firmware.
