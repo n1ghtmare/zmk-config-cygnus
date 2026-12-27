@@ -28,6 +28,10 @@ it also tries the shield name with its last `_`-separated suffix removed, so
 Dongle mode:
 
 - `cygnus_dongle` / `cygnus_dongle_with_studio` -> the Prospector
+- `cygnus_dongle_no_display` -> the Prospector without the display code (the
+  screen stays dark). A fallback if the display build is ever unstable. It
+  keeps the ZMK Studio keymap and all pairings, so you can switch between it
+  and `cygnus_dongle_with_studio` by flashing.
 - `cygnus_left_peripheral` -> left half
 - `cygnus_right_peripheral` -> right half
 

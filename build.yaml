@@ -64,6 +64,14 @@ include:
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
     artifact-name: cygnus_dongle_with_studio
+  # Fallback: the same dongle without the Prospector display code. The screen
+  # stays dark, but the dongle runs plain ZMK. Use it if the display build is
+  # ever unstable. Studio-enabled, so the keymap saved from ZMK Studio loads.
+  - board: seeeduino_xiao_ble
+    shield: cygnus_dongle
+    snippet: studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_STUDIO=y
+    artifact-name: cygnus_dongle_no_display
   # Both halves as peripherals (the left one is no longer central).
   - board: nice_nano_v2
     shield: cygnus_left
